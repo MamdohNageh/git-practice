@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Products</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="page-head">
+    <h1>Products</h1>
+    <p class="page-note">A small practice page. The prices are not real.</p>
+  </header>
+
+  <main>
+    <section id="products" class="grid" aria-label="Products"></section>
+
+    <section class="cart" aria-labelledby="cart-title">
+      <h2 id="cart-title">Your cart</h2>
+      <ul id="cart-lines" class="cart-lines"></ul>
+      <dl class="totals">
+        <div><dt>Subtotal</dt><dd id="subtotal">0.00 EGP</dd></div>
+        <div><dt>Tax (10%)</dt><dd id="tax">0.00 EGP</dd></div>
+        <div class="grand"><dt>Total</dt><dd id="total">0.00 EGP</dd></div>
+      </dl>
+    </section>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
